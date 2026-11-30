@@ -1,0 +1,22 @@
+{
+  "domain": "ble_csc",
+  "name": "BLE Cycling Cadence (CSC)",
+  "codeowners": [
+    "@ms1535"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "documentation": "https://www.bluetooth.com/specifications/specs/cycling-speed-and-cadence-profile-1-0/",
+  "iot_class": "local_push",
+  "requirements": [
+    "bleak-retry-connector>=3.4.0"
+  ],
+  "version": "1.0.0",
+  "bluetooth": [
+    {
+      "service_uuid": "00001816-0000-1000-8000-00805f9b34fb"
+    }
+  ]
+}

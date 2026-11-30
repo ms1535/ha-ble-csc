@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Confirm BLE Cadence Sensor",
+        "description": "Do you want to add **{name}** to Home Assistant?"
+      },
+      "user": {
+        "title": "Add BLE Cadence Sensor",
+        "description": "Enter your cadence sensor's Bluetooth MAC address (spin the crank first so it's awake).",
+        "data": {
+          "address": "Bluetooth MAC Address (e.g. AA:BB:CC:DD:EE:FF)",
+          "name": "Device Name"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This cadence sensor is already configured."
+    }
+  }
+}
